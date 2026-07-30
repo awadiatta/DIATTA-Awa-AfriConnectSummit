@@ -4,16 +4,296 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact & Inscription - AfriConnect Summit 2026</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Style CSS principal -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                AfriConnect <span>Summit 2026</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="programme.html" class="nav-link">Programme</a></li>
+                <li class="nav-item"><a href="intervenants.html" class="nav-link">Intervenants</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Bascule du mode sombre/clair">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button id="hamburger" class="hamburger" aria-label="Ouvrir le menu mobile">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
     <main>
+        <!-- Hero Interne -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Inscription & Contact</h1>
+                <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                    <a href="index.html">Accueil</a> &gt; <span>Contact</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Formulaire d'inscription et Informations -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    
+                    <!-- Colonne Formulaire (Gauche) -->
+                    <div class="contact-form-container">
+                        <h2>S'inscrire au Sommet</h2>
+                        <p>Remplissez ce formulaire pour réserver votre place à l'AfriConnect Summit 2026.</p>
+
+                        <!-- Message de succès -->
+                        <div id="success-message" class="success-message" style="display: none;">
+                            <i class="bi bi-check-circle-fill"></i> Votre inscription a été enregistrée avec succès ! Un email de confirmation vous a été envoyé.
+                        </div>
+
+                        <form id="registration-form" novalidate>
+                            <!-- Nom complet -->
+                            <div class="form-group">
+                                <label for="fullname">Nom complet *</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Ex: Triomphant Leblanc" required>
+                                <span class="error-msg" id="error-fullname"></span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">Adresse Email *</label>
+                                <input type="email" id="email" name="email" placeholder="Ex: exemple@email.com" required>
+                                <span class="error-msg" id="error-email"></span>
+                            </div>
+
+                            <!-- Téléphone -->
+                            <div class="form-group">
+                                <label for="phone">Numéro de téléphone *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Ex: +221 77 000 00 00" required>
+                                <span class="error-msg" id="error-phone"></span>
+                            </div>
+
+                            <!-- Type de participation -->
+                            <div class="form-group">
+                                <label for="ticket-type">Type de participation *</label>
+                                <select id="ticket-type" name="ticket-type" required>
+                                    <option value="">-- Sélectionnez un Pass --</option>
+                                    <option value="pass-etudiant">Pass Étudiant</option>
+                                    <option value="pass-professionnel">Pass Professionnel</option>
+                                    <option value="pass-vip">Pass VIP & Networking</option>
+                                </select>
+                                <span class="error-msg" id="error-ticket-type"></span>
+                            </div>
+
+                            <!-- Pays africain (Minimum 10 pays) -->
+                            <div class="form-group">
+                                <label for="country">Pays de résidence *</label>
+                                <select id="country" name="country" required>
+                                    <option value="">-- Sélectionnez votre pays --</option>
+                                    <option value="senegal">Sénégal</option>
+                                    <option value="cote-divoire">Côte d'Ivoire</option>
+                                    <option value="ghana">Ghana</option>
+                                    <option value="nigeria">Nigeria</option>
+                                    <option value="cameroun">Cameroun</option>
+                                    <option value="egypte">Égypte</option>
+                                    <option value="mali">Mali</option>
+                                    <option value="kenya">Kenya</option>
+                                    <option value="afrique-du-sud">Afrique du Sud</option>
+                                    <option value="maroc">Maroc</option>
+                                    <option value="autre">Autre pays</option>
+                                </select>
+                                <span class="error-msg" id="error-country"></span>
+                            </div>
+
+                            <!-- Message / Motivation -->
+                            <div class="form-group">
+                                <label for="message">Message ou motivations *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Expliquez vos attentes pour ce sommet (minimum 20 caractères)..." required></textarea>
+                                <span class="error-msg" id="error-message"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">Valider mon inscription</button>
+                        </form>
+                    </div>
+
+                    <!-- Colonne Informations de contact (Droite) -->
+                    <div class="contact-info-container">
+                        <h2>Informations Utiles</h2>
+                        <p>Des questions concernant l'événement ou le lieu ? Contactez directement notre équipe.</p>
+
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt-fill info-icon"></i>
+                            <div>
+                                <h4>Lieu de l'événement</h4>
+                                <p>Centre International de Conférences Abdou Diouf (CICAD), Dakar, Sénégal</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-envelope-fill info-icon"></i>
+                            <div>
+                                <h4>Email Général</h4>
+                                <p>contact@africonnectsummit.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-telephone-fill info-icon"></i>
+                            <div>
+                                <h4>Infoline / WhatsApp</h4>
+                                <p>+221 33 800 00 00</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-clock-fill info-icon"></i>
+                            <div>
+                                <h4>Horaires du Sommet</h4>
+                                <p>15 - 17 Novembre 2026 : 08h30 - 18h00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ en Accordéon CSS Pur -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Foire Aux Questions (FAQ)</h2>
+                <div class="faq-accordion">
+                    
+                    <!-- Question 1 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq-1" class="faq-toggle">
+                        <label for="faq-1" class="faq-header">
+                            <span>Comment obtenir mon pass d'accès ?</span>
+                            <i class="bi bi-chevron-down faq-arrow"></i>
+                        </label>
+                        <div class="faq-body">
+                            <p>Après validation de votre formulaire d'inscription, un e-mail de confirmation contenant votre badge numérique avec QR Code vous sera envoyé automatiquement.</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq-2" class="faq-toggle">
+                        <label for="faq-2" class="faq-header">
+                            <span>L'événement est-il accessible en ligne (streaming) ?</span>
+                            <i class="bi bi-chevron-down faq-arrow"></i>
+                        </label>
+                        <div class="faq-body">
+                            <p>Oui, l'ensemble des conférences principales et des keynotes sera retransmis en direct pour les personnes inscrites au Pass En Ligne.</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq-3" class="faq-toggle">
+                        <label for="faq-3" class="faq-header">
+                            <span>Des tarifs préférentiels sont-ils disponibles pour les étudiants ?</span>
+                            <i class="bi bi-chevron-down faq-arrow"></i>
+                        </label>
+                        <div class="faq-body">
+                            <p>Absolument ! Les étudiants bénéficient de 50% de réduction sur sélection du "Pass Étudiant" dans le formulaire et sur présentation d'une carte d'étudiant valide lors du check-in.</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq-4" class="faq-toggle">
+                        <label for="faq-4" class="faq-header">
+                            <span>Quelles sont les modalités de restauration sur place ?</span>
+                            <i class="bi bi-chevron-down faq-arrow"></i>
+                        </label>
+                        <div class="faq-body">
+                            <p>Des espaces de restauration et des pauses café sont intégrés dans le programme quotidien. Le Pass VIP inclut un accès prioritaire au buffet exécutif.</p>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="faq-item">
+                        <input type="checkbox" id="faq-5" class="faq-toggle">
+                        <label for="faq-5" class="faq-header">
+                            <span>Puis-je modifier mes informations après soumission ?</span>
+                            <i class="bi bi-chevron-down faq-arrow"></i>
+                        </label>
+                        <div class="faq-body">
+                            <p>Oui, il vous suffit de contacter le support à l'adresse contact@africonnectsummit.com en précisant votre nom et la référence de votre badge.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Carte Google Maps -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">Localisation du Sommet</h2>
+                <div class="map-responsive">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.9193155822363!2d-17.4676861!3d14.6937021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec1723122111111%3A0x1111111111111111!2sDakar%2C%20Senegal!5e0!3m2!1sfr!2ssn!4v1700000000000!5m2!1sfr!2ssn" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Carte du lieu de l'événement">
+                    </iframe>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>AfriConnect Summit</h3>
+                <p>Le sommet de référence pour l'innovation, la technologie et l'entrepreneuriat en Afrique.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation rapide</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="contact.html">Contact & Inscription</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> AfriConnect Summit. Tous droits réservés.</p>
+            <button id="back-to-top" class="back-to-top-btn" aria-label="Retourner en haut de la page">
+                <i class="bi bi-arrow-up-short"></i>
+            </button>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>

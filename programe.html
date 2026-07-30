@@ -4,16 +4,267 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Programme - AfriConnect Summit 2026</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Style CSS principal -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                AfriConnect <span>Summit 2026</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="programme.html" class="nav-link active">Programme</a></li>
+                <li class="nav-item"><a href="intervenants.html" class="nav-link">Intervenants</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Bascule du mode sombre/clair">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button id="hamburger" class="hamburger" aria-label="Ouvrir le menu mobile">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
     <main>
+        <!-- Hero Interne -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Programme Officiel</h1>
+                <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                    <a href="index.html">Accueil</a> &gt; <span>Programme</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Section Onglets & Planning -->
+        <section class="schedule-section">
+            <div class="container">
+                <h2 class="section-title">Planning de la Conférence</h2>
+                
+                <!-- Onglets des 3 Jours -->
+                <div class="tabs-container">
+                    <button class="tab-btn active" data-tab="day1">Jour 1 - 15 Nov</button>
+                    <button class="tab-btn" data-tab="day2">Jour 2 - 16 Nov</button>
+                    <button class="tab-btn" data-tab="day3">Jour 3 - 17 Nov</button>
+                </div>
+
+                <!-- Planning Jour 1 -->
+                <div id="day1" class="tab-content active">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>08:30 - 09:30</td>
+                                <td>Accueil des participants & Check-in</td>
+                                <td>Équipe d'organisation</td>
+                                <td>Hall Principal</td>
+                            </tr>
+                            <tr>
+                                <td>09:30 - 10:30</td>
+                                <td>Cérémonie d'ouverture & Keynote : L'Avenir du Web Africain</td>
+                                <td>Amina Diop</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                            <tr>
+                                <td>11:00 - 12:30</td>
+                                <td>Table Ronde : Financer les startups Tech en Afrique</td>
+                                <td>Kwame Mensah & Panelists</td>
+                                <td>Salle Innovation</td>
+                            </tr>
+                            <tr>
+                                <td>14:00 - 15:30</td>
+                                <td>Atelier : Développement Web Moderne avec JS Vanilla</td>
+                                <td>Robert Diassé</td>
+                                <td>Lab 1</td>
+                            </tr>
+                            <tr>
+                                <td>16:00 - 17:30</td>
+                                <td>Session Networking & Keynote Tech</td>
+                                <td>David Osei</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Planning Jour 2 -->
+                <div id="day2" class="tab-content">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 - 10:30</td>
+                                <td>UI/UX Design : Créer pour les usagers africains</td>
+                                <td>Sarah Hassan</td>
+                                <td>Auditorium B</td>
+                            </tr>
+                            <tr>
+                                <td>10:45 - 12:15</td>
+                                <td>Intelligence Artificielle & Traitement du Langage Naturel</td>
+                                <td>Amina Diop</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                            <tr>
+                                <td>14:00 - 15:30</td>
+                                <td>Cloud Computing & Sécurité des données</td>
+                                <td>David Osei</td>
+                                <td>Salle Tech</td>
+                            </tr>
+                            <tr>
+                                <td>15:45 - 17:00</td>
+                                <td>Hackathon Express : Démonstration de Projets</td>
+                                <td>Participants</td>
+                                <td>Hall Principal</td>
+                            </tr>
+                            <tr>
+                                <td>17:00 - 18:00</td>
+                                <td>Keynote : E-commerce et FinTech de demain</td>
+                                <td>Kwame Mensah</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Planning Jour 3 -->
+                <div id="day3" class="tab-content">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Heure</th>
+                                <th>Session</th>
+                                <th>Intervenant</th>
+                                <th>Salle</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 - 10:30</td>
+                                <td>Big Data & Analyse de données au service du développement</td>
+                                <td>Fatou Sow</td>
+                                <td>Salle Data</td>
+                            </tr>
+                            <tr>
+                                <td>10:45 - 12:15</td>
+                                <td>Pitch Session : Les 10 startups d'avenir</td>
+                                <td>Jury d'Investisseurs</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                            <tr>
+                                <td>14:00 - 15:30</td>
+                                <td>Atelier : Stratégies de passage à l'échelle (Scale-up)</td>
+                                <td>Kofi Annan</td>
+                                <td>Salle Business</td>
+                            </tr>
+                            <tr>
+                                <td>15:45 - 16:30</td>
+                                <td>Remise des prix du Hackathon</td>
+                                <td>Comité d'organisation</td>
+                                <td>Auditorium A</td>
+                            </tr>
+                            <tr>
+                                <td>16:30 - 18:00</td>
+                                <td>Cérémonie de Clôture & Cocktail Panafricain</td>
+                                <td>Tous les intervenants</td>
+                                <td>Jardin / Hall</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Thématiques -->
+        <section class="topics-section">
+            <div class="container">
+                <h2 class="section-title">Les Grandes Thématiques</h2>
+                <div class="topics-grid">
+                    <article class="topic-card">
+                        <i class="bi bi-cpu-fill topic-icon"></i>
+                        <h3>IA & Technologie</h3>
+                        <p>Explorez les algorithmes d'apprentissage automatique, la robotique et les solutions technologiques adaptées aux défis locaux.</p>
+                    </article>
+                    <article class="topic-card">
+                        <i class="bi bi-graph-up-arrow topic-icon"></i>
+                        <h3>Business & FinTech</h3>
+                        <p>Analysez les opportunités de financement, la croissance des entreprises technologiques et la numérisation des services financiers.</p>
+                    </article>
+                    <article class="topic-card">
+                        <i class="bi bi-palette-fill topic-icon"></i>
+                        <h3>UI/UX & Design</h3>
+                        <p>Concevez des interfaces centrées sur l'utilisateur, inclusives et adaptées aux spécificités culturelles et réseaux d'Afrique.</p>
+                    </article>
+                    <article class="topic-card">
+                        <i class="bi bi-database-fill-check topic-icon"></i>
+                        <h3>Data & Cloud</h3>
+                        <p>Maîtrisez la gouvernance des données, le stockage Cloud et l'infrastructure nécessaire à la transformation numérique.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>AfriConnect Summit</h3>
+                <p>Le sommet de référence pour l'innovation, la technologie et l'entrepreneuriat en Afrique.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation rapide</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="contact.html">Contact & Inscription</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> AfriConnect Summit. Tous droits réservés.</p>
+            <button id="back-to-top" class="back-to-top-btn" aria-label="Retourner en haut de la page">
+                <i class="bi bi-arrow-up-short"></i>
+            </button>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>

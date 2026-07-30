@@ -4,16 +4,203 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intervenants - AfriConnect Summit 2026</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Style CSS principal -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                AfriConnect <span>Summit 2026</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="programme.html" class="nav-link">Programme</a></li>
+                <li class="nav-item"><a href="intervenants.html" class="nav-link active">Intervenants</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Bascule du mode sombre/clair">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button id="hamburger" class="hamburger" aria-label="Ouvrir le menu mobile">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
     <main>
+        <!-- Hero Interne -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Nos Intervenants</h1>
+                <nav class="breadcrumb" aria-label="Fil d'Ariane">
+                    <a href="index.html">Accueil</a> &gt; <span>Intervenants</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Section Filtrage et Grille -->
+        <section class="speakers-section">
+            <div class="container">
+                
+                <!-- Boutons de filtre -->
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="ia-tech">IA & Tech</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="data">Data</button>
+                </div>
+
+                <!-- Grille des 9 Intervenants -->
+                <div class="speakers-full-grid">
+                    <!-- Intervenant 1 -->
+                    <article class="speaker-card" data-category="ia-tech">
+                        <img src="images/speaker1.jpg" alt="Portrait de Amina Diop" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Amina Diop</h3>
+                            <p class="speaker-title">VP Artificial Intelligence</p>
+                            <span class="speaker-category-badge">IA & Tech</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Sénégal</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 2 -->
+                    <article class="speaker-card" data-category="business">
+                        <img src="images/speaker2.jpg" alt="Portrait de Kwame Mensah" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Kwame Mensah</h3>
+                            <p class="speaker-title">Fondateur & CEO, TechPay</p>
+                            <span class="speaker-category-badge">Business</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Ghana</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 3 -->
+                    <article class="speaker-card" data-category="design">
+                        <img src="images/speaker3.jpg" alt="Portrait de Sarah Hassan" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Sarah Hassan</h3>
+                            <p class="speaker-title">Lead Product Designer</p>
+                            <span class="speaker-category-badge">Design</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Égypte</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 4 -->
+                    <article class="speaker-card" data-category="data">
+                        <img src="images/speaker4.jpg" alt="Portrait de David Osei" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>David Osei</h3>
+                            <p class="speaker-title">Directeur Cloud & Data</p>
+                            <span class="speaker-category-badge">Data</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Côte d'Ivoire</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 5 -->
+                    <article class="speaker-card" data-category="ia-tech">
+                        <img src="images/speaker5.jpg" alt="Portrait de Jean-Luc Bakayoko" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Jean-Luc Bakayoko</h3>
+                            <p class="speaker-title">Architecte logiciel & DevOps</p>
+                            <span class="speaker-category-badge">IA & Tech</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Cameroun</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 6 -->
+                    <article class="speaker-card" data-category="business">
+                        <img src="images/speaker6.jpg" alt="Portrait de Fatou Sow" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Fatou Sow</h3>
+                            <p class="speaker-title">Investisseuse Venture Capital</p>
+                            <span class="speaker-category-badge">Business</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Nigeria</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 7 -->
+                    <article class="speaker-card" data-category="design">
+                        <img src="images/speaker7.jpg" alt="Portrait de Thomas Kassi" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Thomas Kassi</h3>
+                            <p class="speaker-title">UX Researcher & Strategist</p>
+                            <span class="speaker-category-badge">Design</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Kenya</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 8 -->
+                    <article class="speaker-card" data-category="data">
+                        <img src="images/speaker8.jpg" alt="Portrait de Mariam Kone" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Mariam Koné</h3>
+                            <p class="speaker-title">Data Scientist Lead</p>
+                            <span class="speaker-category-badge">Data</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Mali</span>
+                        </div>
+                    </article>
+
+                    <!-- Intervenant 9 -->
+                    <article class="speaker-card" data-category="ia-tech">
+                        <img src="images/speaker9.jpg" alt="Portrait de Samuel Mbeki" class="speaker-img">
+                        <div class="speaker-info">
+                            <h3>Samuel Mbeki</h3>
+                            <p class="speaker-title">Spécialiste Cybersécurité</p>
+                            <span class="speaker-category-badge">IA & Tech</span>
+                            <span class="speaker-country"><i class="bi bi-geo-alt"></i> Afrique du Sud</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>AfriConnect Summit</h3>
+                <p>Le sommet de référence pour l'innovation, la technologie et l'entrepreneuriat en Afrique.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation rapide</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programme.html">Programme</a></li>
+                    <li><a href="intervenants.html">Intervenants</a></li>
+                    <li><a href="contact.html">Contact & Inscription</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> AfriConnect Summit. Tous droits réservés.</p>
+            <button id="back-to-top" class="back-to-top-btn" aria-label="Retourner en haut de la page">
+                <i class="bi bi-arrow-up-short"></i>
+            </button>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>
