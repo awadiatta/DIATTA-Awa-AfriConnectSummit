@@ -128,7 +128,7 @@ img {
 
 .btn-primary {
     background-color: var(--primary-color);
-    color: #ffffff;
+    color: black
 }
 
 .btn-primary:hover {
@@ -144,7 +144,7 @@ img {
 
 .btn-secondary:hover {
     background-color: var(--primary-color);
-    color: #ffffff;
+    color: blue
     transform: translateY(-2px);
 }
 
@@ -321,7 +321,7 @@ img {
 
 .social-links a:hover {
     background-color: var(--accent-color);
-    color: #ffffff;
+    color: black
     transform: translateY(-3px);
 }
 
